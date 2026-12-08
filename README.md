@@ -1,7 +1,7 @@
 # Alexandru-Mihai Cioponea
 
 **Automotive Embedded Systems (M.Sc., UPT) · AI Product Builder · Founder @ [Aethelark](https://aethelark.com)**  
-Timișoara, Romania · `alex@aethelark.com`
+Timișoara, Romania · `alex@aethelark.com` · [LinkedIn](https://www.linkedin.com/in/alexandru-cioponea-22269a215/)
 
 ---
 
