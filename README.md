@@ -24,6 +24,6 @@ I study Automotive Embedded Software at Politehnica University of Timișoara (M.
 
 ### Experience & Education
 - **Aethelark** — Founder & Product Builder (2025 – Present)
-- **ZF Group** — Safety Active Systems Test Labs Intern (2024)
-- **Delgaz Grid S.A.** — Network Access & SAP Authorization Intern (2020)
+- **ZF Group** — Safety Active Systems Student Lab Program (2024)
+- **Delgaz Grid S.A.** — System Onboarding & Access Intern (2020)
 - **Politehnica University of Timișoara** — M.Sc. Automotive Embedded Software (in progress) · B.Sc. Automation & Applied Informatics
