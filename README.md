@@ -1,7 +1,7 @@
 # Alexandru Cioponea
 
 **Systems Engineer · Chief Product Engineer at [Aethelark](https://aethelark.com)**  
-Timișoara, Romania · `alex@aethelark.com` · [LinkedIn](https://www.linkedin.com/in/alexandru-cioponea-22269a215/)
+Europe · `alex@aethelark.com` · [LinkedIn](https://www.linkedin.com/in/alexandru-cioponea-22269a215/)
 
 ---
 
