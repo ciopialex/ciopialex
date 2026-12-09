@@ -24,6 +24,7 @@ The optimization side comes from Xilinx FPGA design: parallelizing work and reus
 - **[Aethelark-3D](https://github.com/ciopialex/Aethelark-3D)** — Module that finds models, slices, prints and monitors Elegoo 3D printers.
 - **[SensorFusion](https://github.com/ciopialex/SensorFusion)** — Camera and radar sensor fusion prototype from a Hella Forvia university project (Python).
 - **[Memory-Stack](https://github.com/ciopialex/Memory-Stack)** — AUTOSAR memory stack study in embedded C.
+- **[KeyShield](https://github.com/ciopialex/KeyShield)** — Free protection against acoustic keystroke attacks, where an AI model learns to recover what you type from the sound of your keys through the microphone. Also built into Space-Eagle.
 - **[Aethelark-Upscale](https://github.com/ciopialex/Aethelark-Upscale)** — Local 300 DPI image upscaling for print, with Lanczos4 and Real-ESRGAN.
 
 ---
