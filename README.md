@@ -1,6 +1,6 @@
 # Alexandru Cioponea
 
-**Systems Engineer · Chief Product Engineer at [Aethelark](https://aethelark.com)**  
+**Systems Engineer · [Aethelark](https://aethelark.com)**  
 Europe · `alex@aethelark.com` · [LinkedIn](https://www.linkedin.com/in/alexandru-cioponea-22269a215/)
 
 ---
@@ -9,6 +9,8 @@ Europe · `alex@aethelark.com` · [LinkedIn](https://www.linkedin.com/in/alexand
 I'm a systems engineer bringing AI-assisted systems into the physical world. At **Aethelark** I work across hardware, electronics and software to build systems for homes and small businesses, from the devices themselves to the software that runs them.
 
 I draw on automotive engineering: standardization, as in AUTOSAR, and optimization across both hardware and software. I apply those ideas to applied artificial intelligence.
+
+The optimization side comes from Xilinx FPGA design: parallelizing work and reusing data so that every clock cycle counts. Drawing on AMD's work in that space, I apply the same principles to context engineering, problem solving and resource management in my everyday AI work.
 
 ### Areas
 - **Embedded & systems:** embedded C on ARM Cortex-M (NXP FRDM-KL25Z) and Arduino, AUTOSAR memory stack architecture, camera and radar sensor fusion.
@@ -27,7 +29,7 @@ I draw on automotive engineering: standardization, as in AUTOSAR, and optimizati
 ---
 
 ### Background
-- **Aethelark** — Chief Product Engineer (2025 – Present)
+- **Aethelark** (2026 – Present)
 - **ZF Group** — Safety Active Systems Student Lab Program (2024)
 - **Delgaz Grid S.A.** — System Onboarding & Access Intern (2020)
 - **Politehnica University of Timișoara** — studies in Automotive Embedded Systems
