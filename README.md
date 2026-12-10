@@ -6,7 +6,7 @@ Europe · `alex@aethelark.com` · [LinkedIn](https://www.linkedin.com/in/alexcio
 ---
 
 ### What I do
-I'm a systems engineer bringing AI-assisted systems into the physical world. At **Aethelark** I work across hardware, electronics and software to build systems for homes and small businesses, from the devices themselves to the software that runs them.
+My passion is helping people accelerate their endeavors and bring real value through technology. I'm a systems engineer bringing AI-assisted systems into the physical world. At **Aethelark** I work across hardware, electronics and software to build systems for homes and small businesses, from the devices themselves to the software that runs them.
 
 I draw on automotive engineering: standardization, as in AUTOSAR, and optimization across both hardware and software. I apply those ideas to applied artificial intelligence.
 
