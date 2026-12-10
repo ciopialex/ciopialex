@@ -1,7 +1,7 @@
 # Alexandru Cioponea
 
 **Systems Engineer · [Aethelark](https://aethelark.com)**  
-Europe · `alex@aethelark.com` · [LinkedIn](https://www.linkedin.com/in/alexandru-cioponea-22269a215/)
+Europe · `alex@aethelark.com` · [LinkedIn](https://www.linkedin.com/in/alexcioponea)
 
 ---
 
